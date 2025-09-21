@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\uC815\uC2DC\uC6B0\\Desktop\\HW03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{86A30786-6F71-4116-BBA2-6C79182BA442}|HW03\\HW03.vcxproj|C:\\Users\\\uC815\uC2DC\uC6B0\\Desktop\\HW03\\HW03\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{86A30786-6F71-4116-BBA2-6C79182BA442}|HW03\\HW03.vcxproj|solutionrelative:HW03\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.c",
+              "DocumentMoniker": "C:\\Users\\\uC815\uC2DC\uC6B0\\Desktop\\HW03\\HW03\\main.c",
+              "RelativeDocumentMoniker": "HW03\\main.c",
+              "ToolTip": "C:\\Users\\\uC815\uC2DC\uC6B0\\Desktop\\HW03\\HW03\\main.c",
+              "RelativeToolTip": "HW03\\main.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-09-21T14:19:35.69Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
